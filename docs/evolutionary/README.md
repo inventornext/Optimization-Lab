@@ -1,0 +1,1 @@
+# Evolutionary optimization\n\nDocument algorithm lineage. Distinguish original methods from variants; include equations, parameter adaptation, pseudocode, citations and deviations.\n

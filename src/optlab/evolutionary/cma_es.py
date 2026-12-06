@@ -1,0 +1,1 @@
+"""CMA-ES placeholder. Document covariance adaptation and step-size control."""\n

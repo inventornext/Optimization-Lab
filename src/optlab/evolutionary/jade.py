@@ -1,0 +1,1 @@
+"""JADE placeholder. Cite and implement the published adaptation and archive rules."""\n

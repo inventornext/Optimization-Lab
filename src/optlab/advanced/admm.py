@@ -1,0 +1,1 @@
+"""ADMM placeholder. Document splitting, residuals and stopping criteria."""\n

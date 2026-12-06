@@ -1,0 +1,1 @@
+"""BFGS placeholder. Document line search and curvature-condition handling."""\n

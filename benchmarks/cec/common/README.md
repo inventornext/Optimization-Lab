@@ -1,0 +1,1 @@
+# Shared CEC infrastructure\n\nOnly place genuinely shared utilities here after confirming suite compatibility. Avoid silently sharing transformations or constants across suite years.\n

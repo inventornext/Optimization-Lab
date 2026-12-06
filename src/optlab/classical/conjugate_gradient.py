@@ -1,0 +1,1 @@
+"""Nonlinear Conjugate Gradient placeholder. Specify update formula and restart policy."""\n

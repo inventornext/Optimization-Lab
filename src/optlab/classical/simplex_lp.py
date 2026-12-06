@@ -1,0 +1,1 @@
+"""Linear-programming simplex placeholder. Specify standard-form conventions."""\n

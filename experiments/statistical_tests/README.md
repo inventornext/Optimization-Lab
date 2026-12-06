@@ -1,0 +1,1 @@
+# Statistical analysis\n\nPotential methods include Wilcoxon signed-rank tests, Friedman tests with appropriate post-hoc correction, effect sizes and confidence intervals. Select tests based on the experimental design and assumptions.\n

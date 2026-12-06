@@ -1,0 +1,1 @@
+"""Nelder-Mead placeholder. Document reflection, expansion, contraction and shrink steps."""\n

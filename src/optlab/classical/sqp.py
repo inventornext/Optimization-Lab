@@ -1,0 +1,1 @@
+"""Sequential Quadratic Programming placeholder for constrained nonlinear problems."""\n

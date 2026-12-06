@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the versioned release and its associated paper when available."
+title: "Optimization-Lab"
+type: software
+authors:
+  - family-names: "Maintainer"
+    given-names: "Project"
+version: 0.1.0

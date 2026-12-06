@@ -1,0 +1,1 @@
+"""Ant Colony Optimization placeholder. Specify problem encoding and pheromone model."""\n

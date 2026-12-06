@@ -1,0 +1,1 @@
+"""Stopping criteria placeholder. Support budgets and algorithm-specific criteria."""\n
