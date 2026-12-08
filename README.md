@@ -3,6 +3,7 @@
 **Benchmark functions, black-box optimizers and fair statistical comparison in a few lines of Python.**
 
 [![tests](https://github.com/inventornext/Optimization-Lab/actions/workflows/tests.yml/badge.svg)](https://github.com/inventornext/Optimization-Lab/actions/workflows/tests.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961874.svg)](https://doi.org/10.5281/zenodo.24961874)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Many papers compare optimizers in ways that are hard to trust: different budgets, different
@@ -167,8 +168,21 @@ pytest
 
 ## Citing
 
-If this library helps your work, please cite it using [CITATION.cff](CITATION.cff)
-(GitHub shows a "Cite this repository" button).
+If this library helps your work, please cite it (GitHub also shows a "Cite this repository" button):
+
+> Pandey, G. K. (2026). *Optimization-Lab: fair, reproducible benchmarking of black-box optimizers in Python* (Version 0.2.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24961874
+
+```bibtex
+@software{pandey_optimization_lab_2026,
+  author    = {Pandey, Ganesh Kumar},
+  title     = {Optimization-Lab: fair, reproducible benchmarking of black-box optimizers in Python},
+  year      = {2026},
+  version   = {0.2.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24961874},
+  url       = {https://github.com/inventornext/Optimization-Lab}
+}
+```
 
 ## License
 
