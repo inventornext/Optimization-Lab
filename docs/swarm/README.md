@@ -1,1 +1,0 @@
-# Swarm optimization\n\nDocument the mathematical update rules, topology/communication assumptions, parameters, stopping rules and original references.\n

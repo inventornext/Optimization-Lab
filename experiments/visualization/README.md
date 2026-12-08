@@ -1,1 +1,0 @@
-# Visualization\n\nPlot convergence against function evaluations, distributions across independent runs and multiobjective quality indicators where relevant.\n

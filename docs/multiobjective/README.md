@@ -1,1 +1,0 @@
-# Multiobjective optimization\n\nDocument Pareto dominance, nondominated sorting, diversity preservation, reference points, decomposition and evaluation metrics.\n

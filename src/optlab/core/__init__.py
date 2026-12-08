@@ -1,1 +1,0 @@
-"""Core optimization problem and result abstractions."""\n

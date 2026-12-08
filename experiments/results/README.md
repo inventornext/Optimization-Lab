@@ -1,1 +1,0 @@
-# Results\n\nStore generated outputs here. Keep raw data and metadata. Large result files should generally not be committed to version control.\n

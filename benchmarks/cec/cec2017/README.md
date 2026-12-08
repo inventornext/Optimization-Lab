@@ -1,1 +1,0 @@
-# CEC 2017 placeholder\n\nAdd official technical report citation, exact problem track, dimensions, bounds, evaluation budget, run protocol, source provenance and license review before coding.\n

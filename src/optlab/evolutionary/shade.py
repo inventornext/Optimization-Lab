@@ -1,1 +1,0 @@
-"""SHADE placeholder. Specify success-history parameter adaptation precisely."""\n

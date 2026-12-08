@@ -1,1 +1,0 @@
-# Classical optimization methods\n\nAdd one page per method. Include formulation, assumptions, equations, pseudocode, convergence properties, parameter choices, limitations, citations and implementation notes.\n

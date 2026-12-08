@@ -1,1 +1,0 @@
-"""Newton method placeholder. Consider Hessian availability and regularization."""\n

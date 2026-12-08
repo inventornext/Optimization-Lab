@@ -1,1 +1,0 @@
-# Stochastic optimization\n\nThis is a problem/method family, not one algorithm. Document uncertainty models, recourse, sampling and solution methods separately.\n

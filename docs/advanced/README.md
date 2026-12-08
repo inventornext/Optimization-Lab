@@ -1,1 +1,0 @@
-# Advanced methods\n\nRecord method scope carefully. For example, ADMM is an algorithmic framework; Bayesian optimization is a family of sequential model-based methods.\n

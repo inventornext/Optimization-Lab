@@ -1,8 +1,20 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the versioned release and its associated paper when available."
-title: "Optimization-Lab"
+message: "If you use Optimization-Lab in your research, please cite it as below."
+title: "Optimization-Lab: fair, reproducible benchmarking of black-box optimizers in Python"
 type: software
 authors:
-  - family-names: "Maintainer"
-    given-names: "Project"
-version: 0.1.0
+  - family-names: "Pandey"
+    given-names: "Ganesh Kumar"
+    affiliation: "Indian Institute of Technology Kharagpur"
+    orcid: "https://orcid.org/0000-0001-5486-6860"
+repository-code: "https://github.com/inventornext/Optimization-Lab"
+license: MIT
+version: 0.2.0
+date-released: 2026-12-08
+keywords:
+  - optimization
+  - metaheuristics
+  - benchmarking
+  - evolutionary algorithms
+  - differential evolution
+  - CMA-ES

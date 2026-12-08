@@ -1,1 +1,0 @@
-# Integration tests\n\nAdd end-to-end tests when the common API is implemented.\n

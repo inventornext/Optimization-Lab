@@ -1,1 +1,0 @@
-"""Constraint representation placeholder. Define feasibility and violation conventions."""\n

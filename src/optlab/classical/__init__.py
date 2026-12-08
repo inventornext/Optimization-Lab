@@ -1,1 +1,0 @@
-"""Classical numerical optimization algorithms."""\n

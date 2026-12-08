@@ -1,1 +1,0 @@
-"""L-SHADE placeholder. Document population-size reduction and SHADE lineage."""\n

@@ -1,1 +1,0 @@
-# Experiment configurations\n\nStore version-controlled YAML/JSON configurations here. Include all algorithm parameters, seeds, problem dimensions and evaluation budgets.\n

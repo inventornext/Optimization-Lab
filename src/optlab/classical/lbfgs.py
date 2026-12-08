@@ -1,1 +1,0 @@
-"""L-BFGS placeholder. Document memory parameter and two-loop recursion."""\n

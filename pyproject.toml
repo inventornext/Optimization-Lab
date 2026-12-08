@@ -4,29 +4,27 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "optlab"
-version = "0.1.0"
-description = "A reproducible Python library for classical and modern optimization algorithms"
+version = "0.2.0"
+description = "Benchmark functions, black-box optimizers and fair statistical comparison in a few lines"
 readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ganesh Kumar Pandey", email = "ganeshpandey.ee@gmail.com" }]
 requires-python = ">=3.10"
-dependencies = [
-    "numpy>=1.24",
-    "scipy>=1.10",
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+keywords = ["optimization", "metaheuristics", "benchmark", "differential evolution", "CMA-ES", "PSO"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Intended Audience :: Science/Research",
 ]
 
 [project.optional-dependencies]
-dev = [
-    "pytest>=7.4",
-    "pytest-cov>=4.1",
-    "ruff>=0.4",
-    "mypy>=1.8",
-    "matplotlib>=3.7",
-    "pandas>=2.0",
-    "pyyaml>=6.0",
-]
-docs = [
-    "sphinx>=7.0",
-    "myst-parser>=2.0",
-]
+plot = ["matplotlib>=3.7", "pandas>=2.0"]
+dev = ["pytest>=7.4", "matplotlib>=3.7", "pandas>=2.0"]
+
+[project.urls]
+Homepage = "https://github.com/inventornext/Optimization-Lab"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -34,12 +32,3 @@ where = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-ra"
-
-[tool.ruff]
-line-length = 100
-target-version = "py310"
-
-[tool.mypy]
-python_version = "3.10"
-warn_return_any = true
-warn_unused_configs = true

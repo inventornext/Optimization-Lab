@@ -15,3 +15,5 @@ dist/
 .DS_Store
 experiments/results/*
 !experiments/results/README.md
+results.csv
+convergence.png

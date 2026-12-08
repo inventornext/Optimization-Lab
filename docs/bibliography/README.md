@@ -1,1 +1,0 @@
-# Bibliography\n\nStore verified bibliographic records in `references.bib`. Check author order, title, venue, year, pages and DOI against publisher or author records.\n
